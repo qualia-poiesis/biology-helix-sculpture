@@ -1,0 +1,9 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ocs: <https://webizen.au/ontology/ocs#> .
+
+<https://qualia.poiesis.org/entities/biology-helix-sculpture> a poiesis:MadeWorldArtefact ;
+    dct:title "Double-Helix Gold, Teal & Pale-Limestone Biology Sculpture" ;
+    ocs:epistemicClass "Empirical" ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/biology-helix-sculpture#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/biology-helix-sculpture#socket-stocking-aref> .

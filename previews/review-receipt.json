@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 168704,
-    "path": "\\\\?\\C:\\github\\poiesis\\biology-helix-sculpture\\dist\\biology-helix-sculpture.10d",
+    "path": "\\/?/<workspace>/poiesis\\biology-helix-sculpture/dist\\biology-helix-sculpture.10d",
     "sha256": "bb2e293b4fb463dbe08a533b58e305bbf853e57965f714be5f48c17916010754"
   },
   "textures": {

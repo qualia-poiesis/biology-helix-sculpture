@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 8.37453556060791,
     "screen_space_ao_available": true,
@@ -60,16 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 168704,
-    "path": "\\/?/<workspace>/poiesis\\biology-helix-sculpture/dist\\biology-helix-sculpture.10d",
-    "sha256": "bb2e293b4fb463dbe08a533b58e305bbf853e57965f714be5f48c17916010754"
+    "bytes": 169152,
+    "path": "\\\\?\\C:\\github\\poiesis\\biology-helix-sculpture\\dist\\biology-helix-sculpture.10d",
+    "sha256": "d115b7a5d3b6b243c8cbea6c1bf97e92eecbb9327a0090c8555c28bfbeb983f4"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/biology-helix-sculpture.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\biology-helix-sculpture\\dist\\biology-helix-sculpture.hmc",
+    "hmc_sha256": "b222e724a695fe05e94f633cdaa28c3b5a94f02baf3bf0555362b3a64eaa0f3e",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 261727,
+      "bytes": 717761,
       "camera_distance_applied": 8.37453556060791,
       "camera_distance_requested": 8.37453556060791,
       "camera_pitch": 0.2800000011920929,
@@ -80,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "73e12617127c42195e31ad1dd2c0f510e8a01eab421bcba2d9d19dc60ddf2340",
-      "width": 2048
+      "height": 768,
+      "sha256": "23999774b654d37127136f05afb08f496bb34d1aded049b9cc0b1418498ec68a",
+      "width": 768
     },
     {
-      "bytes": 256851,
+      "bytes": 712503,
       "camera_distance_applied": 8.37453556060791,
       "camera_distance_requested": 8.37453556060791,
       "camera_pitch": 0.11999999731779099,
@@ -96,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "d8a83645f284113cd99e4eb8e4c5991f043cf8d6629435f275a023b7fc2426d5",
-      "width": 2048
+      "height": 768,
+      "sha256": "b11f20dd6a5dd64933140824e3c803ecce8de28655675aa26fca3d632afa274b",
+      "width": 768
     },
     {
-      "bytes": 268913,
+      "bytes": 714485,
       "camera_distance_applied": 8.37453556060791,
       "camera_distance_requested": 8.37453556060791,
       "camera_pitch": 0.11999999731779099,
@@ -112,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "906b8e1bbf5c79038a4b875d9e0c0cfdeff48e5323517385c73b203d5a636a44",
-      "width": 2048
+      "height": 768,
+      "sha256": "30beca04f93234d728b765efec6b510a43919c7557f220efed7e893cf515f079",
+      "width": 768
     }
   ]
 }
